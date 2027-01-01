@@ -10,16 +10,15 @@ void count_ones_swar() {
     (void)result;
 }
 
-void convert_integer_to_roman() {
-    int n = 2026;
-    const int values[13] = {1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1};
-    const std::string glyphs[13] = {"M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"};
-    std::string roman;
-    for (int i = 0; i < 13; ++i) {
-        while (n >= values[i]) {
-            roman += glyphs[i];
-            n -= values[i];
-        }
+void parse_hex_text() {
+    std::string hex = "7fE3";
+    long long value = 0;
+    for (char c : hex) {
+        int digit;
+        if (c >= '0' && c <= '9') digit = c - '0';
+        else if (c >= 'a' && c <= 'f') digit = c - 'a' + 10;
+        else digit = c - 'A' + 10;
+        value = value * 16 + digit;
     }
-    (void)roman;
+    (void)value;
 }
