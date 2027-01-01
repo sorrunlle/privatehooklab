@@ -9,6 +9,8 @@ extern "C" void calm_grove();
 int main() {
     count_ones_swar();
     make_change_greedy();
+    convert_integer_to_roman();
+    parse_hex_text();
     mellow_boulder();
     misty_harbor();
     mellow_beacon();
